@@ -20,13 +20,13 @@ beautifulsoup4==4.15.0 \
     --hash=sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7 \
     --hash=sha256:d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9
     # via wagtail
-boto3==1.44.14 \
-    --hash=sha256:46d88885d6ef1863ef0f3622300a61c69f7d95424819751077c80ddebc4ca461 \
-    --hash=sha256:e32345c0439e94fb08c1c806578ea7b86ecd446fd7c7c0960bc1742fd89aaabe
+boto3==1.44.16 \
+    --hash=sha256:2cb7e76959733cdf5cc00feaf8de11c97d53e70a33bfdcb10f10ab46d9fa0a7b \
+    --hash=sha256:dcc1302ec6bc70d7f9dd48be522e7bce1be998d1257720d1f7e8ca97d6bdea73
     # via rhgardenservices (pyproject.toml)
-botocore==1.44.14 \
-    --hash=sha256:1f3cd69aada0fdc7b0b9e2fe5b9af7a527a1a9051151b05c5f16d4d23a4c0523 \
-    --hash=sha256:218052b546bb5ffb34df9964256d7bbe73a0cc5ce1c090c910f5222743f4ff9f
+botocore==1.44.16 \
+    --hash=sha256:a3a74e509c939c9ccb4f9f21ac6492aece27700b41ff8eff7c82f49f9f7cff11 \
+    --hash=sha256:ce4214fde5f76d3a154284cd9476c31cbaf36d744215bfde31b2b0a5fbcce385
     # via
     #   boto3
     #   s3transfer
@@ -510,9 +510,9 @@ django-health-check==4.11.4 \
     --hash=sha256:00a0c3f4f91739fa7a929732e76feb3a6902bfb117bfc178e4935520eae1a694 \
     --hash=sha256:47eb41f72edd307c1b6d70b71e10930ffb7ffcb5bbdc208a4dff86e7abfc674d
     # via rhgardenservices (pyproject.toml)
-django-modelcluster==6.5 \
-    --hash=sha256:459cbf0fb3bbc8c15ea9a2a062abc0d1ef935a38e04aa8ac3cb241c826bbc6dd \
-    --hash=sha256:469b380a294027d5211d0e5d5746e0381f445b058d2229977a58fe0f1c58a596
+django-modelcluster==6.5.1 \
+    --hash=sha256:a33f28fab3dce2031ab2f4eb4ddb7cb82d8f5d1a620fa0547350170db80a7d35 \
+    --hash=sha256:beb2c942348c8cbe2b589e651ed6e61d61c70c8f20b28499aa9683d04637d5da
     # via wagtail
 django-ninja==1.8.0 \
     --hash=sha256:0f043a1aebd2c45e2a124a83e5bd0961491b18cdf81ea57c6abd80607b2c6ef8 \
