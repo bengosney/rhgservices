@@ -20,13 +20,13 @@ beautifulsoup4==4.15.0 \
     --hash=sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7 \
     --hash=sha256:d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9
     # via wagtail
-boto3==1.44.16 \
-    --hash=sha256:2cb7e76959733cdf5cc00feaf8de11c97d53e70a33bfdcb10f10ab46d9fa0a7b \
-    --hash=sha256:dcc1302ec6bc70d7f9dd48be522e7bce1be998d1257720d1f7e8ca97d6bdea73
+boto3==1.44.17 \
+    --hash=sha256:80d1c0e1df3194d3c4ef1cddec3eaa9a1cb05ac8b3d71f4551ee817334c6ca3a \
+    --hash=sha256:ecd7ced3f141b2cbab6cfcf57184f6e4c1ce80983df2c0a89af6bf7902934caf
     # via rhgardenservices (pyproject.toml)
-botocore==1.44.16 \
-    --hash=sha256:a3a74e509c939c9ccb4f9f21ac6492aece27700b41ff8eff7c82f49f9f7cff11 \
-    --hash=sha256:ce4214fde5f76d3a154284cd9476c31cbaf36d744215bfde31b2b0a5fbcce385
+botocore==1.44.17 \
+    --hash=sha256:3e1356f17ab45d2db18a34bfbf0a7830cd7997c30ef6e54d760d3eec58f49fcf \
+    --hash=sha256:baea5535b4dbfd2fadfaefcfadffa55846f6884f6284f489787b874c97f0a89d
     # via
     #   boto3
     #   s3transfer
@@ -466,9 +466,9 @@ dj-database-url==3.1.2 \
     --hash=sha256:544e015fee3efa5127a1eb1cca465f4ace578265b3671fe61d0ed7dbafb5ec8a \
     --hash=sha256:63c20e4bbaa51690dfd4c8d189521f6bf6bc9da9fcdb23d95d2ee8ee87f9ec62
     # via rhgardenservices (pyproject.toml)
-django==6.1.3 \
-    --hash=sha256:a0530e3fdac55d34ccc5893c36f6c57d7a7083064f3d414537e51473648b3290 \
-    --hash=sha256:b5d2d9e35295065d13b1927b3f19a59bd119f737aa6299def14ccca1ae3c8c0d
+django==6.1.4 \
+    --hash=sha256:15426d60693e8d1cdeb73cbbb776a2222a6953cf9e16de32e303bd9581e3cbef \
+    --hash=sha256:941282c664a01ab88c5d895c53ddcd30bb171df880a8f21cae526823ee6ce57b
     # via
     #   rhgardenservices (pyproject.toml)
     #   dj-database-url
@@ -1133,9 +1133,9 @@ six==1.17.0 \
     # via
     #   honeybadger
     #   python-dateutil
-soupsieve==4.1.3 \
-    --hash=sha256:13f70186c8f40bf8d0ff7bbab09a18fb149600b465269207b5e5b588f55fda08 \
-    --hash=sha256:7a390d1a57d1ab7bb228531e9b8a750a5ebf87db774e0ef6faeeac057d22a5bf
+soupsieve==4.1.4 \
+    --hash=sha256:03bbb16915c1e13a4746fdc84a97e5999888aae3208516604d7bfc786aba0aef \
+    --hash=sha256:9f12cb9fabef3bbde8eea07539412512960fe2320d67834b3c5be71d9aea522f
     # via beautifulsoup4
 sqlparse==0.6.1 \
     --hash=sha256:3be5a72d04c873d690d7c6dedd33d6fae2ef82759881ceec02fc2efd0cba564f \
