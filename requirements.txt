@@ -20,13 +20,13 @@ beautifulsoup4==4.15.0 \
     --hash=sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7 \
     --hash=sha256:d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9
     # via wagtail
-boto3==1.44.19 \
-    --hash=sha256:34e1d0fd923c25435c95131e9c2da4bef1c937d2fe2655d59f200601ab53f3fd \
-    --hash=sha256:44a0df026f03730a3b075c0aa21262d2d8361d1457d6d9c86a038548f7e4b537
+boto3==1.44.20 \
+    --hash=sha256:265f2d884f19486b4f809183a9d8a495b4f0559b4274bbc05b34466acea50274 \
+    --hash=sha256:9260343800506e8b75026cc2f247f1197bbb47784733eb95f08d1a9bd640c0c2
     # via rhgardenservices (pyproject.toml)
-botocore==1.44.19 \
-    --hash=sha256:52d58a57c30c460fd167c6548327636cb1c9f03e99a0a9194827589d5e843a57 \
-    --hash=sha256:9988f00452e58376f2836b27af8572747f14ac00a873b3f4132efeac9c0a12a0
+botocore==1.44.20 \
+    --hash=sha256:235761a20cf82233d67bc3fcc55b575701bc0d09dc67c4e890f336d3e44b955b \
+    --hash=sha256:666cf293158d80e7902cee3d1844c369a2e889e8d09f6cc1a67c93fa797b05f7
     # via
     #   boto3
     #   s3transfer
@@ -1171,9 +1171,9 @@ urllib3==2.8.0 \
     # via
     #   botocore
     #   requests
-wagtail==8.1 \
-    --hash=sha256:5c1abb0e11efc31454db0b5312d6786b5d8fdfbef5c815b7d8bacb2ad6bd486c \
-    --hash=sha256:dd7c988377ec6b8fcbd9ea8b5e36d34d800706bb70f927711ff4575619752d42
+wagtail==8.1.1 \
+    --hash=sha256:2b6bc059592cfde14da32a1be5112e7c796510e193d4b7cd252db04a142a2055 \
+    --hash=sha256:6a7de0ed9fde9e4ea477e09f5f647710fe6ab8b1e61465b1767791b93f6f48d6
     # via rhgardenservices (pyproject.toml)
 wheel==0.48.0 \
     --hash=sha256:3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab \
