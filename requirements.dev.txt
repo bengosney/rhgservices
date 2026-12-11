@@ -699,9 +699,9 @@ django-css-modules==0.0.1 \
     --hash=sha256:98dfc51faef272c0277fa567b59e28b6e85e8cd80d5d7b3f0ae5be216665b0b4 \
     --hash=sha256:f810fe7f3bd1ff4aae335f58c29e2c502ae1069abad99cbcd174bfbbcf61aae8
     # via rhgardenservices (pyproject.toml)
-django-debug-toolbar==8.0.0 \
-    --hash=sha256:329dfd6e1c26d9b4501a5cc69294c8bb734206ccb1bd36e96afc4d14128b630a \
-    --hash=sha256:cae32d3e441e608f39f3f1ca6b3f028c38d5d04d74c98d8ab96d46022dee3163
+django-debug-toolbar==9.0.0 \
+    --hash=sha256:d9a4cef937196542421425470d5b2c27227c0639f3820ce8e8823ce6884a3a40 \
+    --hash=sha256:dd4c46764442f2f0f6df4cc82bd115c49f7c7b5fedbd3173d5cb65f5af34b0b7
     # via rhgardenservices (pyproject.toml)
 django-debugtools==2.0 \
     --hash=sha256:085f7bc62a3a5c81c7a0d8643dbc7dfd991cfdffabe7a6d6fbecad0e346608ff \
