@@ -24,9 +24,9 @@ boto3==1.45.4 \
     --hash=sha256:1a2cac552072657800898e5943976d4ef337afb50d28707b23c7118d8c6cb1c5 \
     --hash=sha256:3a37ce5a25223c52f0fe60a1a935ba80d180b9c2d7d48f18844641c1d3046c51
     # via rhgardenservices (pyproject.toml)
-botocore==1.45.4 \
-    --hash=sha256:46b85282ed02fa740ff06b623f9d98dfb779dff27861967b8f04a38eabf52453 \
-    --hash=sha256:aec9f7552cdd05c7ff832e8610493568039c2bba76e2fcd99bf5bc65f2c55227
+botocore==1.45.1 \
+    --hash=sha256:d833853ec5bf8d2385d2dd5e322082503471c3061e3111bbb610cd42e6f041f8 \
+    --hash=sha256:f05c00d52dd393d1c7bebb7426c8ef27d2aed1136b31038600ec52eefdccdae4
     # via
     #   boto3
     #   s3transfer
