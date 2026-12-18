@@ -20,9 +20,9 @@ beautifulsoup4==4.15.0 \
     --hash=sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7 \
     --hash=sha256:d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9
     # via wagtail
-boto3==1.45.4 \
-    --hash=sha256:1a2cac552072657800898e5943976d4ef337afb50d28707b23c7118d8c6cb1c5 \
-    --hash=sha256:3a37ce5a25223c52f0fe60a1a935ba80d180b9c2d7d48f18844641c1d3046c51
+boto3==1.45.1 \
+    --hash=sha256:ce56e9005d56212cfc99b19a19c762d4bf21cf2a282db3a9762d10acf3e2ea2c \
+    --hash=sha256:d8fbe5594a579a03c796b0639ee73186c625c7ed631b157294fce5aa7c1d5bc7
     # via rhgardenservices (pyproject.toml)
 botocore==1.45.4 \
     --hash=sha256:46b85282ed02fa740ff06b623f9d98dfb779dff27861967b8f04a38eabf52453 \
